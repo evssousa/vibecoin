@@ -81,5 +81,6 @@ docs/                    este plano
 | `ADMIN_EMAIL` `ADMIN_PASSWORD_HASH` `SESSION_SECRET` | login do /admin (`npm run admin:hash` gera o hash e o segredo) | 3 |
 | `MEDIA_DIR` | pasta das imagens das matérias (padrão `~/vibecoin-media`, fora da pasta do app) | 3 |
 | `ADSENSE_CLIENT` | liga AdSense, `ads.txt` e banner de cookies | 4 |
+| `GA_MEASUREMENT_ID` | liga o Google Analytics 4 (ID público `G-...`) e o banner de cookies; módulo em `app/analytics/` | 4 |
 
 Modelo em `.env.example`. O `.env` real nunca vai para o Git (repositório público).

@@ -80,13 +80,15 @@ Legenda: ✅ feito · 🔄 em andamento · ⏳ próximo · 💤 depois · ❓ es
 | 4 | Newsletter "Resumo diário": só depois que o AdSense estiver ativo (decisão do dono, 2026-11-14) | 💤 |
 | 4 | Google Search Console: propriedade de Domínio na conta contato@, TXT de verificação no DNS da Hostinger (2026-11-13) | ✅ |
 | 4 | Search Console verificado, sitemap enviado e inspeção de URL sem erros (dono, 2026-11-13) | ✅ |
+| 4 | Google Analytics 4 + banner de cookies em 2 camadas (Estatística e Anúncios separados, Modo de Consentimento v2): módulo `app/analytics/` copiado do animeprofile (plano em `animeprofile/docs/plano-google-analytics.md`). Sem AdSense, o banner mostra só Estatística | 🔄 (código pronto em 2026-11-29, teste e build ok; liga quando o dono criar a propriedade GA4 e o `GA_MEASUREMENT_ID` for cadastrado no Coolify) |
 | 4 | Pedido do AdSense | 💤 |
 | — | Regra de IR da calculadora conferida em 2026-11-13 (MP 1.303 caducou; isenção de R$ 35 mil vale) + texto sobre os 17,5% e a DeCripto | ✅ |
 
 ## Próximos passos
 
 1. **VPS, Parte D** (`docs/migracao-vps.md`): 24 h (backup diário com o banco `vibecoin`, visitas contando, robô publicando) e 7 dias (TTL 3600, tirar o domínio temporário, apagar os dumps em `/root/migracao`). 24 h conferidas em 2026-11-27 (backup das 06:30 UTC com o banco, visitas contando, 7 publicações em 24 h); a awesomeapi saiu e o dólar vem só da CoinGecko.
-2. Reconferir as taxas do comparador daqui a 1–2 meses; tentar incluir a NovaDAX quando a página oficial de taxas abrir.
+2. **Google Analytics:** quando o dono mandar o ID `G-...`, cadastrar `GA_MEASUREMENT_ID` no Coolify (app do vibecoin → Environment Variables), reiniciar e conferir em produção pelo roteiro "Como verificar" de `animeprofile/docs/plano-google-analytics.md` (trocar o domínio).
+3. Reconferir as taxas do comparador daqui a 1–2 meses; tentar incluir a NovaDAX quando a página oficial de taxas abrir.
 4. Mais guias (o que for pedido pela busca; hoje há 9: 5 iniciante, 3 intermediário, 1 avançado). Ideias da próxima leva: blockchain sem jargão, como ler um gráfico de preço (sem previsão), reserva de emergência e renda fixa x cripto (Grana), o que é Drex.
 5. Pedido do AdSense quando houver mais matérias; a newsletter vem depois dele.
 6. **Mídia kit** dentro de "Anuncie" (`app/routes/advertise.tsx`): público e números reais, formatos e pacotes, regras de
@@ -94,6 +96,10 @@ Legenda: ✅ feito · 🔄 em andamento · ⏳ próximo · 💤 depois · ❓ es
    Outra fonte de renda, vale para todos os sites. Falta planejar (`planejador`, tem parte visual); o piloto é o criasite.
 
 ## Pendências suas
+
+- **Google Analytics (2026-11-29):** criar a propriedade GA4 do vibecoin (analytics.google.com, de preferência na conta contato@vibecoin.com.br; fluxo Web com `https://vibecoin.com.br`) e me mandar o ID `G-...`.
+  No fluxo Web: em **Medição otimizada**, desligar "Mudanças de página com base em eventos do histórico do navegador" (senão cada página conta 2 vezes); em Configuração dos dados → Retenção, **14 meses**; Sinais do Google desligados.
+  Depois que ligar, abra `https://vibecoin.com.br/?nao-medir=1` uma vez no seu navegador e no celular para não contar as suas visitas, e leia os textos novos de `/cookies` e `/privacidade`.
 
 - **VPS:** depois de 2026-12-03 (7 dias), apagar `projetos\_migracaoibecoin-*.sql` (o Claude apaga as cópias na VPS).
 - Search Console: mandar a lista de "Por que as páginas não são indexadas" (Indexação → Páginas), com motivo e exemplos. A parte técnica foi conferida em 2026-11-25 (121 páginas do sitemap: 200, canonical certo, sem noindex) e as cotações ganharam texto próprio; o resto depende do relatório.

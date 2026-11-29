@@ -4,7 +4,8 @@ import { DOC_PAGES, SITE } from "~/lib/site";
 import { CookiePrefsButton } from "./CookieConsent";
 import { Logo } from "./ui";
 
-export function Footer({ adsOn }: { adsOn: boolean }) {
+/** prefsOn: anúncios ou Google Analytics ligados (mostra "Preferências de cookies"). */
+export function Footer({ prefsOn }: { prefsOn: boolean }) {
   const available = useAvailability();
   const groups = [
     { title: "Navegue", links: navFor(available) },
@@ -51,7 +52,7 @@ export function Footer({ adsOn }: { adsOn: boolean }) {
             </Link>
           </p>
           <div className="flex flex-wrap gap-x-5 gap-y-2">
-            {adsOn && <CookiePrefsButton className="text-left hover:text-moon" />}
+            {prefsOn && <CookiePrefsButton className="text-left hover:text-moon" />}
             <span>© {new Date().getFullYear()} {SITE.name}</span>
           </div>
         </div>
