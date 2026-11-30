@@ -80,7 +80,7 @@ Legenda: ✅ feito · 🔄 em andamento · ⏳ próximo · 💤 depois · ❓ es
 | 4 | Newsletter "Resumo diário": só depois que o AdSense estiver ativo (decisão do dono, 2026-11-14) | 💤 |
 | 4 | Google Search Console: propriedade de Domínio na conta contato@, TXT de verificação no DNS da Hostinger (2026-11-13) | ✅ |
 | 4 | Search Console verificado, sitemap enviado e inspeção de URL sem erros (dono, 2026-11-13) | ✅ |
-| 4 | Google Analytics 4 + banner de cookies em 2 camadas (Estatística e Anúncios separados, Modo de Consentimento v2): módulo `app/analytics/` copiado do animeprofile (plano em `animeprofile/docs/plano-google-analytics.md`). Sem AdSense, o banner mostra só Estatística | ✅ ligado em 2026-11-29 (`GA_MEASUREMENT_ID=G-VLMD12XKYF` criado pela API do Coolify, app reiniciado; a home já entrega o ID; /, /cookies e /privacidade respondem 200) |
+| 4 | Google Analytics 4 + banner de cookies em 2 camadas (Estatística e Anúncios separados, Modo de Consentimento v2): módulo `app/analytics/` copiado do animeprofile (plano em `animeprofile/docs/plano-google-analytics.md`). Sem AdSense, o banner mostra só Estatística | ✅ ligado em 2026-11-29 (`GA_MEASUREMENT_ID=G-VLMD12XKYF` criado pela API do Coolify, app reiniciado; a home já entrega o ID; /, /cookies e /privacidade respondem 200; banner, GA4 e textos conferidos pelo dono no mesmo dia) |
 | 4 | Pedido do AdSense | 💤 |
 | — | Regra de IR da calculadora conferida em 2026-11-13 (MP 1.303 caducou; isenção de R$ 35 mil vale) + texto sobre os 17,5% e a DeCripto | ✅ |
 
@@ -95,8 +95,6 @@ Legenda: ✅ feito · 🔄 em andamento · ⏳ próximo · 💤 depois · ❓ es
    Outra fonte de renda, vale para todos os sites. Falta planejar (`planejador`, tem parte visual); o piloto é o criasite.
 
 ## Pendências suas
-
-- **Google Analytics (ligado em 2026-11-29):** abra `https://vibecoin.com.br/?nao-medir=1` uma vez no navegador e no celular (para não contar as suas visitas), confira o banner e o Tempo real/DebugView no GA4, e leia os textos novos de `/cookies` e `/privacidade`.
 
 - **VPS:** depois de 2026-12-03 (7 dias), apagar `projetos\_migracaoibecoin-*.sql` (o Claude apaga as cópias na VPS).
 - Search Console: mandar a lista de "Por que as páginas não são indexadas" (Indexação → Páginas), com motivo e exemplos. A parte técnica foi conferida em 2026-11-25 (121 páginas do sitemap: 200, canonical certo, sem noindex) e as cotações ganharam texto próprio; o resto depende do relatório.
