@@ -42,7 +42,7 @@ segundos). Tirar um domínio só apaga roteadores e é seguro. Para **mudar** um
 
 **Apagado em 2026-11-26** (18:04 UTC) com o ok do dono; não há mais volta. A exclusão apagou arquivos e banco antigos e o
 registro `ftp` da zona, e mudou o TTL do `@` para 1800; `@` e `www` (A da VPS), MX, SPF, DKIM, DMARC e a verificação do
-Google ficaram. A caixa `contato@vibecoin.com.br` (pedido "Free Business Email", separado, até 2027-11-14) continua ativa.
+Google ficaram. O e-mail `contato@vibecoin.com.br` está no Zoho Mail desde 2026-11-26; em uso pelo dono (confirmado em 2026-12-03). MX, SPF e DKIM do Zoho na zona.
 
 ## Cuidados
 
