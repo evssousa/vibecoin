@@ -213,3 +213,8 @@ Começar aos **:53** de uma hora (depois do `cotacoes` das :52; o próximo é à
   (`hosting_websites_delete`). Zona: sumiu só o `ftp` e o TTL do `@` foi para 1800; A da VPS, MX, SPF, DKIM, DMARC e TXT do
   Google intactos. Caixa `contato@vibecoin.com.br` ativa (pedido "Free Business Email" separado, válido até 2027-11-14).
   Site seguiu 200 na VPS. Cron Jobs da conta: sobrou só o do animeprofile.
+
+**2026-12-03, limpeza dos dumps (Claude; dono aprovou a lista)**
+- Antes: site 200 e backup do dia (06:30 UTC) íntegro, com o banco `vibecoin`.
+- Apagados na VPS (`/root/migracao`): `vibecoin-ensaio.sql`, `vibecoin-final.sql`, `vibecoin.env`, `media-vibecoin.txt`, `q.sql`.
+- Apagados no PC (`projetos\_migracao`): `vibecoin-ensaio.sql`, `vibecoin-final.sql`. Os arquivos dos outros sites ficaram.

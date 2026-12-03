@@ -86,16 +86,17 @@ Legenda: ✅ feito · 🔄 em andamento · ⏳ próximo · 💤 depois · ❓ es
 
 ## Próximos passos
 
-1. **VPS, Parte D** (`docs/migracao-vps.md`): 24 h (backup diário com o banco `vibecoin`, visitas contando, robô publicando) e 7 dias (TTL 3600, tirar o domínio temporário, apagar os dumps em `/root/migracao`). 24 h conferidas em 2026-11-27 (backup das 06:30 UTC com o banco, visitas contando, 7 publicações em 24 h); a awesomeapi saiu e o dólar vem só da CoinGecko.
+1. **VPS, Parte D** (`docs/migracao-vps.md`), o que falta dos 7 dias: TTL 3600, tirar o domínio temporário, `deploy-vps.md` novo e `deploy-hostinger.md` como histórico. Feito: 24 h conferidas em 2026-11-27; dumps da migração apagados na VPS e no PC em 2026-12-03.
 2. Reconferir as taxas do comparador daqui a 1–2 meses; tentar incluir a NovaDAX quando a página oficial de taxas abrir.
 3. Mais guias (o que for pedido pela busca; hoje há 9: 5 iniciante, 3 intermediário, 1 avançado). Ideias da próxima leva: blockchain sem jargão, como ler um gráfico de preço (sem previsão), reserva de emergência e renda fixa x cripto (Grana), o que é Drex.
 4. Pedido do AdSense quando houver mais matérias; a newsletter vem depois dele.
 5. **Mídia kit** dentro de "Anuncie" (`app/routes/advertise.tsx`): público e números reais, formatos e pacotes, regras de
    conteúdo patrocinado (atenção às regras de publicidade de cripto/finanças), versão para baixar/imprimir e contato.
    Outra fonte de renda, vale para todos os sites. Falta planejar (`planejador`, tem parte visual); o piloto é o criasite.
+6. Juntar menus do admin conforme `respawnou/docs/admin-menus.md` (depois do respawnou ficar pronto e aprovado). Aqui ficam
+   3 menus: Painel (Resumo · Visitas), Matérias e Configuração (Robô · Fila · Fontes · Geral); seção "Como levar para outro site".
 
 ## Pendências suas
 
-- **VPS:** depois de 2026-12-03 (7 dias), apagar `projetos\_migracaoibecoin-*.sql` (o Claude apaga as cópias na VPS).
 - Search Console: mandar a lista de "Por que as páginas não são indexadas" (Indexação → Páginas), com motivo e exemplos. A parte técnica foi conferida em 2026-11-25 (121 páginas do sitemap: 200, canonical certo, sem noindex) e as cotações ganharam texto próprio; o resto depende do relatório.
 - Depois do deploy: abrir o site num celular e num computador (fora do admin, ou em janela anônima: o dono logado não conta), esperar ~10 s e conferir em `/admin/visitas`.
