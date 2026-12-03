@@ -223,3 +223,6 @@ Começar aos **:53** de uma hora (depois do `cotacoes` das :52; o próximo é à
 - Tirado o `vibecoin.189-24-17-85.sslip.io`: domínios, `noindex_domains` e só as linhas dele nos rótulos; deploy `finished`.
 - Conferido: site 200, `http` e `www` com 301, temporário 503, nenhum `defined multiple` no proxy.
 - Falta: TTL 3600 (sem acesso ao DNS da Hostinger nesta sessão). `deploy-hostinger.md` já estava como histórico.
+
+**2026-12-03, TTL (Claude, API da Hostinger)**
+- `A` de `@` e `www` passaram para TTL 3600, mesmo IP; MX, TXT, DKIM e DMARC sem mudança (conferido na lista da zona). Parte D: TTL feito.

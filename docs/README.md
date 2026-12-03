@@ -86,7 +86,7 @@ Legenda: ✅ feito · 🔄 em andamento · ⏳ próximo · 💤 depois · ❓ es
 
 ## Próximos passos
 
-1. **VPS, Parte D** (`docs/migracao-vps.md`): falta só o TTL 3600 de `@` e `www` na zona da Hostinger (em 2026-12-03: `@` 1800, `www` 300). Feito: 24 h conferidas em 2026-11-27; em 2026-12-03, dumps apagados, domínio temporário removido e docs de deploy em dia.
+1. ✅ **VPS, Parte D** (`docs/migracao-vps.md`) concluída em 2026-12-03: 24 h conferidas, TTL 3600, domínio temporário removido, dumps apagados e docs de deploy em dia.
 2. Reconferir as taxas do comparador daqui a 1–2 meses; tentar incluir a NovaDAX quando a página oficial de taxas abrir.
 3. Mais guias (o que for pedido pela busca; hoje há 9: 5 iniciante, 3 intermediário, 1 avançado). Ideias da próxima leva: blockchain sem jargão, como ler um gráfico de preço (sem previsão), reserva de emergência e renda fixa x cripto (Grana), o que é Drex.
 4. Pedido do AdSense quando houver mais matérias; a newsletter vem depois dele.
