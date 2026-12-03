@@ -218,3 +218,8 @@ Começar aos **:53** de uma hora (depois do `cotacoes` das :52; o próximo é à
 - Antes: site 200 e backup do dia (06:30 UTC) íntegro, com o banco `vibecoin`.
 - Apagados na VPS (`/root/migracao`): `vibecoin-ensaio.sql`, `vibecoin-final.sql`, `vibecoin.env`, `media-vibecoin.txt`, `q.sql`.
 - Apagados no PC (`projetos\_migracao`): `vibecoin-ensaio.sql`, `vibecoin-final.sql`. Os arquivos dos outros sites ficaram.
+
+**2026-12-03, domínio temporário (Claude)**
+- Tirado o `vibecoin.189-24-17-85.sslip.io`: domínios, `noindex_domains` e só as linhas dele nos rótulos; deploy `finished`.
+- Conferido: site 200, `http` e `www` com 301, temporário 503, nenhum `defined multiple` no proxy.
+- Falta: TTL 3600 (sem acesso ao DNS da Hostinger nesta sessão). `deploy-hostinger.md` já estava como histórico.

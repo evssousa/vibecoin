@@ -9,7 +9,7 @@ Status: ✅ no ar na VPS desde **2026-11-26** (virada às 14:41–14:55 de Bras�
 | Painel | Coolify 4 em `https://painel.criasite.app` (2FA). Acesso de emergência: SSH root só por chave |
 | App | projeto `vibecoin` → app `vibecoin` (uuid `tovkdkbzipk7pjzfaqb21ei3`), build pelo `Dockerfile`, porta 3000, healthcheck `/robots.txt`, 768 MB |
 | Deploy | **auto-deploy a cada push** na `main` (GitHub App `coolify-sites-evssousa`), troca sem queda |
-| Domínios | `https://vibecoin.com.br` (principal), `https://www.vibecoin.com.br` (301), `https://vibecoin.189-24-17-85.sslip.io` (ensaio, noindex; tirar em 7 dias) |
+| Domínios | `https://vibecoin.com.br` (principal), `https://www.vibecoin.com.br` (301) (o endereço temporário de ensaio saiu em 2026-12-03) |
 | SSL | Let's Encrypt pelo Traefik do Coolify, renovação automática |
 | Banco | MariaDB 11.8 compartilhado `mariadb-sites` (projeto `bancos`), banco e usuário `vibecoin`; `DB_HOST` = `djg6eojhrivnayhax7ohoszd`. Migrations rodam a cada início do app |
 | Mídia | `/srv/sites/vibecoin/media` no servidor → `/data/media` no container (imagens das matérias, `AAAA/MM/`) |
