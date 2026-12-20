@@ -48,3 +48,9 @@ Google ficaram. O e-mail `contato@vibecoin.com.br` está no Zoho Mail desde 2026
 
 - Variável nova ou alterada no Coolify só entra no container com **deploy** (o restart não basta).
 - A `economia.awesomeapi.com.br` (dólar) já respondia 429 na Hostinger; o código usa o dólar derivado da CoinGecko.
+
+## Painel da agência (Mídia Kest)
+
+Desde 2026-12-19, `painel-midiakest.mjs` pergunta a cada minuto ao painel da Mídia Kest se o site pode ficar no ar e manda a contagem de
+páginas abertas. Variáveis no Coolify: `MIDIAKEST_URL` e `MIDIAKEST_CHAVE`; sem elas, não faz nada. Sem mensalidade, o site só sai do ar se o dono
+tirar em `/admin/sites` do painel. Se um dia houver aviso de pagamento, colocar o endereço em `livres`. Se o painel cair, o site fica como estava. Detalhes: `midiakest/docs/ecossistema.md`.
