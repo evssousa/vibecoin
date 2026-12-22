@@ -28,6 +28,14 @@ mercado em português claro, mostra os preços em reais e oferece ferramentas qu
 leitor. As notícias são produzidas por um pipeline editorial automático com IA, que lê as principais
 fontes do mercado cripto, escreve em português e confere a qualidade antes de publicar.
 
+## A proposta
+
+Cripto ainda chega ao brasileiro em inglês, em dólar e cheia de promessa de lucro. O Vibecoin faz o
+contrário: **português claro, valores em reais e nenhuma recomendação de compra**. As ferramentas
+respondem às perguntas práticas (quanto vale, quanto pago de imposto, quanto teria hoje se tivesse
+guardado um pouco por mês) e as notícias explicam o que mudou. O site se sustenta com anúncios, e por
+isso cada página precisa ser útil por si só.
+
 ### Destaques
 
 - **Robô editorial com IA** — coleta as principais fontes do mercado cripto, escolhe as pautas, junta
@@ -62,11 +70,11 @@ fontes do mercado cripto, escreve em português e confere a qualidade antes de p
 |---|---|
 | Frontend | React 19, React Router 8 (modo framework, SSR), Tailwind CSS 4, TypeScript |
 | Servidor | Node.js, Express 5 |
-| Banco | MySQL (`mysql2`), migrations SQL versionadas e aplicadas no start |
+| Banco | MariaDB (`mysql2`), migrations SQL versionadas e aplicadas no início do app |
 | Dados de mercado | CoinGecko (cotações e histórico), alternative.me (medo e ganância) |
 | Mídia | `sharp` (imagens convertidas para WebP e servidas pelo próprio site) |
 | IA | Google Gemini |
-| Hospedagem | Hostinger (app Node.js + MySQL + Cron Jobs), deploy automático a cada push |
+| Hospedagem | VPS própria com Coolify (Docker), MariaDB e tarefas agendadas, deploy automático a cada push |
 
 ## Decisões técnicas
 
@@ -83,7 +91,7 @@ O registro completo está em [`docs/decisoes.md`](docs/decisoes.md). Alguns exem
 - **Fontes escolhidas com critério.** O robô lê veículos internacionais e a Agência Brasil (licença
   CC BY); não reescreve sites brasileiros concorrentes e, quando um site bloqueia robôs, usa só o texto
   que ele mesmo publica no RSS — nada de se passar por navegador.
-- **Jobs em segundo plano por causa da CDN.** A CDN da hospedagem corta requisições acima de ~55 s e
+- **Jobs em segundo plano por causa da CDN.** Na primeira hospedagem, a CDN cortava requisições acima de ~55 s e
   escrever uma matéria pode levar mais: as rotas respondem na hora e o resultado fica no banco.
 - **Cotações sem depender de API na hora da visita.** Um job grava preços, histórico e panorama do
   mercado no banco a cada 15 minutos, dentro do limite gratuito da CoinGecko; se uma fonte cair, o site
