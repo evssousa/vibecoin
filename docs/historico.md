@@ -2,6 +2,7 @@
 
 O que já foi feito, mais recente no topo. **Só consulta:** o que falta está no [README.md](README.md). Procure por palavra em vez de ler inteiro.
 
+- 2026-12-24: 3 guias novos (migration 014): blockchain sem jargão, reserva de emergência e o que é o Drex. Meta de 12 guias fechada. Drex escrito conforme o BC divulgado em set/2025, com aviso para conferir no bcb.gov.br.
 - 2026-12-24: documentação reorganizada. O README passou a ter só metas, próximos passos e pendências; o texto anterior está abaixo.
 
 ---

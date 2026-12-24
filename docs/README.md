@@ -5,7 +5,7 @@ diz o que falta. O que já foi feito está em [historico.md](historico.md) (só 
 
 ## Status
 
-**Versão 1: 4 de 8 metas prontas.** Previsão: 17/01/2027 para a parte que depende de nós. A resposta do AdSense depende do Google.
+**Versão 1: 5 de 8 metas prontas.** Previsão: 17/01/2027 para a parte que depende de nós. A resposta do AdSense depende do Google.
 
 | Meta da versão 1 | Status |
 |---|---|
@@ -13,7 +13,7 @@ diz o que falta. O que já foi feito está em [historico.md](historico.md) (só 
 | Cotações, com texto próprio nas 20 páginas | ✅ |
 | Ferramentas: conversor, calculadora de IR, simulador e comparador | ✅ |
 | Visitas, Google Analytics e Search Console | ✅ |
-| 12 guias (hoje são 9) | ⏳ |
+| 12 guias | ✅ |
 | Taxas do comparador reconferidas | ⏳ |
 | Preparo e pedido do AdSense | ⏳ |
 | Menus do painel juntados | ⏳ |
@@ -22,15 +22,14 @@ Legenda: ✅ feito · 🔄 em andamento · ⏳ falta
 
 ## Próximos passos
 
-1. Escrever 3 guias: blockchain sem jargão, reserva de emergência e o que é Drex (M)
-2. Reconferir as taxas do comparador nos sites oficiais; a última conferência foi em 14/11 (P)
-3. Aplicar aqui o que a recusa do Respawnou ensinou: páginas finas fora do Google e menos notícias reescritas por dia (M)
-4. Pedir o AdSense, depois de 1 e 3 (P)
-5. Juntar os menus do painel em 3: Painel, Matérias e Configuração, copiando o módulo do Respawnou (`respawnou/docs/admin-menus.md`) (M)
+1. Reconferir as taxas do comparador nos sites oficiais; a última conferência foi em 14/11 (P)
+2. Aplicar aqui o que a recusa do Respawnou ensinou: páginas finas fora do Google e menos notícias reescritas por dia (M)
+3. Pedir o AdSense, depois de 2 e da leitura dos guias novos (P)
+4. Juntar os menus do painel em 3: Painel, Matérias e Configuração, copiando o módulo do Respawnou (`respawnou/docs/admin-menus.md`) (M)
 
 ## Pendências suas
 
-- **Guias novos:** ler os 3 depois de publicados.
+- **Guias novos:** ler os 3 no ar (blockchain, reserva de emergência, Drex). O do Drex manda conferir o status no site do Banco Central: se mudou, avise.
 - **AdSense:** fazer o pedido na sua conta quando o Claude avisar que está pronto.
 
 ## Depois da versão 1
