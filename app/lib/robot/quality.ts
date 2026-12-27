@@ -2,7 +2,7 @@
 // do Anime Profile), com as regras de finanças: nada de recomendação, promessa de lucro ou previsão
 // de preço apresentada como fato. Problemas viram uma lista que volta para o Gemini refazer; o que
 // tem troca segura é corrigido aqui, sem gastar outra chamada.
-import { countWords, numbersIn } from "./text.ts";
+import { countWords, inventedNumbers } from "./text.ts";
 
 export type DraftBlock = { type: "p" | "h2" | "h3" | "ul" | "quote"; text?: string; items?: string[] };
 
@@ -345,10 +345,8 @@ export function checkDraft(d: DraftArticle, ctx: CheckContext): string[] {
     issues.push("A fonte trata parte do assunto como rumor/vazamento, mas o texto apresenta como fato. Deixe claro o que não é oficial.");
 
   // Todo número da matéria precisa existir nas fontes (anos atual, anterior e seguinte são tolerados).
-  const allowed = numbersIn(ctx.sourceText);
   const year = new Date().getUTCFullYear();
-  [year - 1, year, year + 1].forEach((y) => allowed.add(String(y)));
-  const invented = [...numbersIn([d.title, d.excerpt, d.metaDescription, plain].join(" "))].filter((n) => !allowed.has(n));
+  const invented = inventedNumbers([d.title, d.excerpt, d.metaDescription, plain].join(" "), ctx.sourceText, [year - 1, year, year + 1].map(String));
   if (invented.length) issues.push(`Números que não estão nas fontes: ${invented.slice(0, 5).join(", ")}. Use só números das fontes.`);
   return issues;
 }
