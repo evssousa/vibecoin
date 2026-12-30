@@ -6,7 +6,7 @@ Status: ✅ no ar na VPS desde **2026-11-26** (virada às 14:41–14:55 de Bras�
 | Item | Valor |
 |---|---|
 | Servidor | VPS Hostinger KVM 1 (1 vCPU, 4 GB, swap 4 GB), Ubuntu 24.04, IPv4 `189.24.17.85` (sem AAAA), compartilhada com criasite e respawnou |
-| Painel | Coolify 4 em `https://painel.criasite.app` (2FA). Acesso de emergência: SSH root só por chave |
+| Painel | Coolify 4 em `https://painel.midiakest.com.br` (2FA). Acesso de emergência: SSH root só por chave |
 | App | projeto `vibecoin` → app `vibecoin` (uuid `tovkdkbzipk7pjzfaqb21ei3`), build pelo `Dockerfile`, porta 3000, healthcheck `/robots.txt`, 768 MB |
 | Deploy | **auto-deploy a cada push** na `main` (GitHub App `coolify-sites-evssousa`), troca sem queda |
 | Domínios | `https://vibecoin.com.br` (principal), `https://www.vibecoin.com.br` (301) (o endereço temporário de ensaio saiu em 2026-12-03) |
